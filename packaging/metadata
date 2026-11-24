@@ -1,0 +1,16 @@
+[Application]
+name=io.github.skyarse.WhereSpace
+runtime=org.gnome.Platform/x86_64/50
+sdk=org.gnome.Sdk/x86_64/50
+command=where-space
+required-flatpak=1.18.0;
+
+[Context]
+sockets=wayland;fallback-x11;
+filesystems=host-root:ro;
+
+[Session Bus Policy]
+org.freedesktop.FileManager1=talk
+
+[Environment]
+GSK_RENDERER=cairo

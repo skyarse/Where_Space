@@ -1,0 +1,17 @@
+[package]
+name = "where-space"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+gtk = { package = "gtk4", version = "0.10", features = ["v4_10"] }
+libc = "0.2"
+rusqlite = "0.37"
+
+[profile.dev]
+debug = 0
+
+[profile.release]
+opt-level = "s"
+lto = "thin"
+strip = true

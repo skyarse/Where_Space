@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Куда делось место?
+Comment=Сравнение снимков занятого места на диске
+Comment[en]=Compare disk usage snapshots
+Exec=where-space
+Icon=io.github.skyarse.WhereSpace
+Terminal=false
+Categories=System;Filesystem;
+Keywords=диск;место;папки;снимок;disk;space;usage;
+StartupNotify=true

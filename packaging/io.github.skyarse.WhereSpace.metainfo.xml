@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.skyarse.WhereSpace</id>
+  <name>Куда делось место?</name>
+  <name xml:lang="en">Where Did the Space Go?</name>
+  <summary>Сравнение снимков занятого места на диске</summary>
+  <summary xml:lang="en">Compare disk usage snapshots</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <launchable type="desktop-id">io.github.skyarse.WhereSpace.desktop</launchable>
+  <description>
+    <p>Scan folders and mounted volumes, browse disk usage and compare changes since the previous scan.</p>
+    <p xml:lang="ru">Показывает размеры папок и файлов на смонтированных дисках и изменения с предыдущего сканирования.</p>
+  </description>
+  <releases>
+    <release version="0.1.0" date="2026-11-23" type="development"/>
+  </releases>
+  <content_rating type="oars-1.1"/>
+</component>
