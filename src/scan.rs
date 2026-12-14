@@ -4,6 +4,7 @@ use std::fs::{self, File};
 use std::io;
 use std::os::fd::{AsRawFd, FromRawFd};
 use std::os::unix::ffi::{OsStrExt, OsStringExt};
+use std::os::unix::fs::OpenOptionsExt;
 use std::path::{Component, Path, PathBuf};
 use std::sync::atomic::{AtomicBool, Ordering};
 
@@ -190,7 +191,10 @@ struct Root {
 impl Root {
     fn open(path: &Path) -> io::Result<Self> {
         let path = normalize(path)?;
-        let mut file = File::open("/")?;
+        let mut file = File::options()
+            .read(true)
+            .custom_flags(libc::O_PATH | directory_flags())
+            .open("/")?;
         let mapped = host_path(&path);
         for part in mapped.components() {
             if let Component::Normal(name) = part {
